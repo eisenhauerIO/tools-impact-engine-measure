@@ -19,7 +19,7 @@ dependencies = [
   "pysyncon",
   "causalml",
   "online_retail_simulator @ git+https://github.com/eisenhauerIO/tools-online-retail-simulator.git",
-  "artifact-store @ git+https://github.com/eisenhauerIO/utils-artifact-store.git"
+  "artifact-store @ git+https://github.com/eisenhauerIO/tools-artifact-store.git"
 ]
 
 [project.urls]
